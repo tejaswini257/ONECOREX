@@ -30,9 +30,11 @@ export const HeroSection = () => {
           alt="Luxury Interior Design"
           className="w-full h-full object-cover scale-110"
         />
-        {/* Gradient Overlays */}
-        <div className="absolute inset-0 bg-gradient-hero" />
-        <div className="absolute inset-0 bg-background/30" />
+         {/* Soft translucent shade */}
+         <div className="absolute inset-0 bg-gradient-hero" />
+        <div className="absolute inset-0 bg-background/5" />
+
+
       </motion.div>
 
       {/* Content */}
